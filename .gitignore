@@ -1,0 +1,25 @@
+# Ignore IDE / OS junk
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Ignore log files
+*.log
+error_log
+
+# Ignore composer dependencies (if any)
+vendor/
+composer.lock
+
+# Ignore sensitive configuration (if you later add .env)
+.env
+config.local.php
+
+# Ignore database dumps (except install.sql)
+*.sql
+!install.sql
+
+# Ignore temporary files
+*.tmp
+*.cache
